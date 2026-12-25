@@ -1,3 +1,5 @@
+<img src="./Asset-designs/nav-brand-thing.svg" alt="Well you didnt open this is a proper markdown viewer :( How sadd... This is just a fancy text sayin ReFactor, so no biggie.">
+
 # Documentation of ReFacrtor
 
 Well, Refacor is only a plain HTML, CSS, JS site so you
