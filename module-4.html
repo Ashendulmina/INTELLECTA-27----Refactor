@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Balance Your Screen Time - ReFactor</title>
+  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@300;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/module-4.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a href="./index.html" class="brand">
+        <img src="./img/logo-no-bg-vector.svg" alt="ReFactor" class="brand-mark" />
+      </a>
+      <nav class="nav" aria-label="Module navigation">
+        <a href="./index.html#modules">Modules</a>
+        <a href="#exercise">Exercise</a>
+        <a href="#checks">Checks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap mod-main">
+    <aside class="chapter-rail" aria-label="In this guide">
+      <div class="chapter-sticky">
+        <span class="chapter-title">In this guide</span>
+        <nav class="chapter-list">
+          <a href="#point-switching" class="chapter-link is-current" data-chapter="point-switching">Cost of switching</a>
+          <a href="#point-batching" class="chapter-link" data-chapter="point-batching">Batching checks</a>
+          <a href="#point-defaults" class="chapter-link" data-chapter="point-defaults">Quiet hours and friction</a>
+          <a href="#exercise" class="chapter-link" data-chapter="exercise">Weekly focus math</a>
+          <a href="#checks" class="chapter-link" data-chapter="checks">Quick checks</a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="mod-content">
+      <section class="mod-head">
+        <h1>Balance Your Screen Time</h1>
+        <p class="mod-lead">
+          Screen time rarely feels heavy in one giant block. It usually leaks out in tiny thirty second glances at messages, feeds, and notifications that break up study sessions and stretch a one hour task across an entire evening.
+        </p>
+      </section>
+
+      <article class="reading-flow">
+        <section id="point-switching" class="point-section">
+          <h2>What constant context switching actually costs</h2>
+          <p>
+            Glancing at a banner notification only takes a few seconds, yet your brain does not snap right back to where it was. Every time you jump from notes or code to a group chat and back again, you spend extra minutes re-reading the line you were on and rebuilding your train of thought.
+          </p>
+          <p>
+            Across a seven day week, twenty small interruptions a day easily turn into hours of lost momentum. You end up feeling like you spent all evening at your desk while barely finishing half of what you planned.
+          </p>
+        </section>
+
+        <section id="point-batching" class="point-section">
+          <h2>Checking in batches instead of on demand</h2>
+          <p>
+            Instead of letting every app tap you on the shoulder whenever someone posts, flip the schedule so you decide when to look. Work in a focused forty or fifty minute block with messages silenced, then take five or ten minutes between blocks to reply to texts, check feeds, and clear alerts all at once.
+          </p>
+          <p>
+            Almost nothing in a student group chat or social feed needs an answer inside ninety seconds. Batching keeps you responsive without handing your attention over to whoever happens to type next.
+          </p>
+        </section>
+
+        <section id="point-defaults" class="point-section">
+          <h2>Adding a little friction to automatic habits</h2>
+          <p>
+            Most quick phone checks are muscle memory rather than conscious choices. Unlocking your screen and tapping the same corner icon happens before you even notice you picked up the phone.
+          </p>
+          <p>
+            Small changes break that loop without requiring superhuman willpower. Turn off lock screen previews for non-urgent apps, move distracting icons off your first home screen, and leave your phone across the room while you work through a tough problem set.
+          </p>
+        </section>
+      </article>
+
+      <section id="exercise" class="exercise-stream" aria-labelledby="exercise-heading">
+        <div class="exercise-header">
+          <h2 id="exercise-heading">See how interruptions stack across a week</h2>
+          <div class="sample-switch" aria-label="Routine presets">
+            <button type="button" class="sample-tab" data-preset="heavy">Always on</button>
+            <button type="button" class="sample-tab is-active" data-preset="mixed">Typical day</button>
+            <button type="button" class="sample-tab" data-preset="batched">Batched blocks</button>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <div class="slider-row">
+            <div class="slider-meta">
+              <label for="pingsRange" class="slider-label">Phone or tab checks during study hours</label>
+              <span id="pingsVal" class="slider-value">18 checks a day</span>
+            </div>
+            <input type="range" id="pingsRange" class="range-input" min="2" max="45" value="18" />
+          </div>
+
+          <div class="slider-row">
+            <div class="slider-meta">
+              <label for="refocusRange" class="slider-label">Average minutes lost getting back on track</label>
+              <span id="refocusVal" class="slider-value">4 minutes each</span>
+            </div>
+            <input type="range" id="refocusRange" class="range-input" min="1" max="10" value="4" />
+          </div>
+        </div>
+
+        <div id="focusResult" class="focus-result"></div>
+      </section>
+
+      <section id="checks" class="checks-stream" aria-labelledby="checks-heading">
+        <div class="checks-top">
+          <h2 id="checks-heading">Three quick checks</h2>
+          <span id="scoreText">0 of 3 answered</span>
+        </div>
+
+        <div id="checksList" class="checks-list"></div>
+      </section>
+
+      <div class="mod-footer-nav">
+        <a href="./module-3.html" class="btn-ghost">Previous: Module 3</a>
+        <a href="./index.html#modules" class="btn-main">All modules</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="./js/module-4.js"></script>
+</body>
+</html>

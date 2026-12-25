@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Strong Passwords, Strong Defense - ReFactor</title>
+  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@300;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/module-2.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a href="./index.html" class="brand">
+        <img src="./img/logo-no-bg-vector.svg" alt="ReFactor" class="brand-mark" />
+      </a>
+      <nav class="nav" aria-label="Module navigation">
+        <a href="./index.html#modules">Modules</a>
+        <a href="#exercise">Exercise</a>
+        <a href="#checks">Checks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap mod-main">
+    <aside class="chapter-rail" aria-label="In this guide">
+      <div class="chapter-sticky">
+        <span class="chapter-title">In this guide</span>
+        <nav class="chapter-list">
+          <a href="#point-length" class="chapter-link is-current" data-chapter="point-length">Length over tricks</a>
+          <a href="#point-patterns" class="chapter-link" data-chapter="point-patterns">Predictable habits</a>
+          <a href="#point-reuse" class="chapter-link" data-chapter="point-reuse">One leak, many accounts</a>
+          <a href="#exercise" class="chapter-link" data-chapter="exercise">Test a passphrase</a>
+          <a href="#checks" class="chapter-link" data-chapter="checks">Quick checks</a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="mod-content">
+      <section class="mod-head">
+        <h1>Strong Passwords, Strong Defense</h1>
+        <p class="mod-lead">
+          Turning a short password into <code>P@ssw0rd1!</code> feels clever, yet guessing tools test swaps like <code>@</code> for <code>a</code> and <code>0</code> for <code>o</code> almost immediately. Real strength comes from enough length that guessing takes too many combinations, paired with a unique secret for each account.
+        </p>
+      </section>
+
+      <article class="reading-flow">
+        <section id="point-length" class="point-section">
+          <h2>Why length beats clever swaps</h2>
+          <p>
+            Every extra character multiplies the number of possible combinations instead of just adding one more guess at the end. An eight character password with mixed symbols still falls quickly to automated guessing when it relies on a short root word, while a longer passphrase made of unrelated words stretches the search space dramatically.
+          </p>
+
+          <figure class="mod-diagram">
+            <img
+              src="./module-diagrams/module-2-diagram.svg"
+              alt="Comparison between short predictable password swaps and a longer multi-word passphrase"
+            />
+          </figure>
+
+          <p>
+            You do not need a string that looks like keyboard noise to be strong. Four or five everyday words put together with spaces or separators are much easier for a person to remember and much harder for a script to guess than a short word with an exclamation mark tacked onto the back.
+          </p>
+        </section>
+
+        <section id="point-patterns" class="point-section">
+          <h2>The habits guessing lists check first</h2>
+          <p>
+            Guessing dictionaries are built around real human shortcuts: names, birth years, school or team tags, repeated characters, and keyboard walks like <code>qwerty</code> or <code>123456</code>. When people type <code>Welcome2025!</code> or <code>MyName123</code>, they are using a pattern thousands of other people also pick.
+          </p>
+          <p>
+            Avoid building passwords out of personal details you share publicly or reuse on forms. If a guesser knows a bit about you or pulls from leaked password lists, predictable roots and trailing years are among the first things tested.
+          </p>
+        </section>
+
+        <section id="point-reuse" class="point-section">
+          <h2>How one breach reaches everything else</h2>
+          <p>
+            Even a decent password becomes a liability if you use it across five or ten sites. When one smaller service gets breached and its password list leaks, attackers test those same email and password pairs on mail, banking, gaming, and school accounts automatically.
+          </p>
+          <p>
+            Keep every login separate, and use a password manager or your device keychain so you are not forced to recycle the same few strings. Turn on two factor authentication on important accounts too, so a stolen password alone still hits a second lock.
+          </p>
+        </section>
+      </article>
+
+      <section id="exercise" class="exercise-stream" aria-labelledby="exercise-heading">
+        <div class="exercise-header">
+          <h2 id="exercise-heading">Test how a passphrase holds up</h2>
+          <div class="sample-switch" aria-label="Preset examples">
+            <button type="button" class="sample-tab" data-preset="weak">Weak habit</button>
+            <button type="button" class="sample-tab" data-preset="tricky">Swap trick</button>
+            <button type="button" class="sample-tab" data-preset="strong">Long passphrase</button>
+          </div>
+        </div>
+
+        <div class="tester-input-group">
+          <label for="passInput" class="tester-label">Type a password or passphrase to inspect</label>
+          <div class="tester-row">
+            <input
+              type="text"
+              id="passInput"
+              class="pass-input"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="Try a phrase like harbor-lantern-rain-cedar"
+            />
+            <button type="button" class="clear-btn" id="clearPassBtn">Clear</button>
+          </div>
+        </div>
+
+        <div id="passFeedback" class="pass-feedback"></div>
+      </section>
+
+      <section id="checks" class="checks-stream" aria-labelledby="checks-heading">
+        <div class="checks-top">
+          <h2 id="checks-heading">Three quick checks</h2>
+          <span id="scoreText">0 of 3 answered</span>
+        </div>
+
+        <div id="checksList" class="checks-list"></div>
+      </section>
+
+      <div class="mod-footer-nav">
+        <a href="./module-1.html" class="btn-ghost">Previous: Module 1</a>
+        <a href="./index.html#modules" class="btn-main">All modules</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="./js/module-2.js"></script>
+</body>
+</html>

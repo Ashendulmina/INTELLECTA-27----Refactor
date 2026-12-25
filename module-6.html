@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Detox - ReFactor</title>
+  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@300;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/module-6.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a href="./index.html" class="brand">
+        <img src="./img/logo-no-bg-vector.svg" alt="ReFactor" class="brand-mark" />
+      </a>
+      <nav class="nav" aria-label="Module navigation">
+        <a href="./index.html#modules">Modules</a>
+        <a href="#exercise">Exercise</a>
+        <a href="#checks">Checks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap mod-main">
+    <aside class="chapter-rail" aria-label="In this guide">
+      <div class="chapter-sticky">
+        <span class="chapter-title">In this guide</span>
+        <nav class="chapter-list">
+          <a href="#point-late" class="chapter-link is-current" data-chapter="point-late">Late night scrolling</a>
+          <a href="#point-space" class="chapter-link" data-chapter="point-space">Screen-free boundaries</a>
+          <a href="#point-realistic" class="chapter-link" data-chapter="point-realistic">Routines that stick</a>
+          <a href="#exercise" class="chapter-link" data-chapter="exercise">Build a wind-down</a>
+          <a href="#checks" class="chapter-link" data-chapter="checks">Quick checks</a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="mod-content">
+      <section class="mod-head">
+        <h1>Digital Detox: Taking a Break for Your Mind</h1>
+        <p class="mod-lead">
+          Taking a break from screens does not mean throwing your phone in a drawer for a month and vanishing from group chats. It is about giving your eyes, sleep, and attention a real off-switch at the end of the day so tomorrow starts clear.
+        </p>
+      </section>
+
+      <article class="reading-flow">
+        <section id="point-late" class="point-section">
+          <h2>Why late night scrolling wears you down</h2>
+          <p>
+            After a long stretch of classes, homework, or coding, lying in bed with a bright feed feels like resting, yet your brain keeps processing new clips, replies, and updates right up until you close your eyes. Autoplaying videos and endless feeds are built to remove natural stopping points.
+          </p>
+          <p>
+            Even when you fall asleep right after putting the phone down, late stimulation cuts into deep rest and leaves you groggy the next morning. Stepping off screens thirty to forty five minutes before sleep lets your head actually wind down instead of staying on alert.
+          </p>
+        </section>
+
+        <section id="point-space" class="point-section">
+          <h2>Making a small physical boundary at night</h2>
+          <p>
+            If your phone charges right beside your pillow, checking it at midnight takes zero effort. Moving the charger across the room or onto a desk outside your bed space turns a mindless reach into a deliberate choice.
+          </p>
+          <p>
+            Pair that with a basic alarm clock or your phone's scheduled sleep mode so you do not have an excuse to keep unlocking the screen just to check the time. Once the device is out of arm's reach, the urge to keep refreshing fades much faster than expected.
+          </p>
+        </section>
+
+        <section id="point-realistic" class="point-section">
+          <h2>Picking offline habits you actually enjoy</h2>
+          <p>
+            Trying to quit every screen all weekend usually collapses by Sunday afternoon because schoolwork, friends, and hobbies all touch the web. Smaller, repeatable breaks work far better than extreme rules you abandon after three days.
+          </p>
+          <p>
+            Keep something low-effort ready for the gap before sleep or during a Sunday afternoon break, like a paperback book, sketching, stretching, listening to music with the screen locked, or talking with family. When you have something concrete to switch to, stepping away feels like a reset rather than boredom.
+          </p>
+        </section>
+      </article>
+
+      <section id="exercise" class="exercise-stream" aria-labelledby="exercise-heading">
+        <div class="exercise-header">
+          <h2 id="exercise-heading">Put together a realistic wind-down</h2>
+          <span id="pickedCount" class="picked-count">2 habits selected</span>
+        </div>
+
+        <p class="exercise-intro">
+          Pick the habits you would actually follow on a school night to see how they shape your evening rest and morning focus.
+        </p>
+
+        <div id="habitList" class="habit-list"></div>
+
+        <div id="detoxSummary" class="detox-summary"></div>
+      </section>
+
+      <section id="checks" class="checks-stream" aria-labelledby="checks-heading">
+        <div class="checks-top">
+          <h2 id="checks-heading">Three quick checks</h2>
+          <span id="scoreText">0 of 3 answered</span>
+        </div>
+
+        <div id="checksList" class="checks-list"></div>
+      </section>
+
+      <div class="mod-footer-nav">
+        <a href="./module-5.html" class="btn-ghost">Previous: Module 5</a>
+        <a href="./index.html#modules" class="btn-main">Back to all modules</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="./js/module-6.js"></script>
+</body>
+</html>

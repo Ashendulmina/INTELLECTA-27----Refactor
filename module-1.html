@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Think Before You Click - ReFactor</title>
+  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@300;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/module-1.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a href="./index.html" class="brand">
+        <img src="./img/logo-no-bg-vector.svg" alt="ReFactor" class="brand-mark" />
+      </a>
+      <nav class="nav" aria-label="Module navigation">
+        <a href="./index.html#modules">Modules</a>
+        <a href="#exercise">Exercise</a>
+        <a href="#checks">Checks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap mod-main">
+    <aside class="chapter-rail" aria-label="In this guide">
+      <div class="chapter-sticky">
+        <span class="chapter-title">In this guide</span>
+        <nav class="chapter-list">
+          <a href="#point-domains" class="chapter-link is-current" data-chapter="point-domains">Reading domains</a>
+          <a href="#point-urgency" class="chapter-link" data-chapter="point-urgency">Artificial urgency</a>
+          <a href="#point-destinations" class="chapter-link" data-chapter="point-destinations">Where links lead</a>
+          <a href="#exercise" class="chapter-link" data-chapter="exercise">Sample messages</a>
+          <a href="#checks" class="chapter-link" data-chapter="checks">Quick checks</a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="mod-content">
+      <section class="mod-head">
+        <h1>Think Before You Click</h1>
+        <p class="mod-lead">
+          Most bad clicks do not happen because someone is careless. They happen when a message hits you right after a long day, uses a familiar name, and gives you a link that looks ordinary at first glance.
+        </p>
+      </section>
+
+      <article class="reading-flow">
+        <section id="point-domains" class="point-section">
+          <h2>Reading a domain before you trust it</h2>
+          <p>
+            People scan web addresses from left to right and stop as soon as they spot a familiar word. If a link reads <code>microsoft.account.ml</code>, the word you recognize sits up front, even though the actual site belongs to <code>account.ml</code> and not to Microsoft. Look right before the first single slash for the real host, and pay close attention to small swaps like extra hyphens, extra words, or numbers standing in for letters.
+          </p>
+
+          <figure class="mod-diagram">
+            <img
+              src="./module-diagrams/module-1-diagram.svg"
+              alt="URL breakdown showing protocol, subdomain, actual domain, top level domain, and path"
+            />
+          </figure>
+
+          <p>
+            Subdomains work the same way in reverse. A real subdomain of <code>ananda.edu.lk</code> ends with <code>.ananda.edu.lk</code> before the path begins. When an address tacks a real brand name onto the left side of a stranger domain, treat it like a stranger.
+          </p>
+        </section>
+
+        <section id="point-urgency" class="point-section">
+          <h2>Why fake urgency works so well</h2>
+          <p>
+            A calm message gives you time to think, open your own tab, and check whether the request makes sense. A trap tries to steal that pause. Phrases like a 30 minute deadline, a locked account notice, or a surprise reward are there to push your thumb before your skepticism catches up.
+          </p>
+          <p>
+            When something feels urgent, slow down on purpose. Even if a warning turns out to be real, typing the address yourself or opening a bookmarked page you already trust will still get you where you need to go without handing your login to a link from a chat or inbox.
+          </p>
+        </section>
+
+        <section id="point-destinations" class="point-section">
+          <h2>When what you see is not what you open</h2>
+          <p>
+            Buttons, shortened links, and clean looking text rarely show the full picture until you inspect where they point. A message can claim to be from a classmate, a school office, or a billing team while sending you to an unrelated login form that only mimics the real page.
+          </p>
+          <p>
+            If a link arrives unexpectedly, especially through a forwarded message or an account you barely use, pause and verify outside the message. Checking the sender channel or opening the service on your own saves a lot of cleanup later.
+          </p>
+        </section>
+      </article>
+
+      <section id="exercise" class="exercise-stream" aria-labelledby="exercise-heading">
+        <div class="exercise-header">
+          <h2 id="exercise-heading">Try reading a few messages</h2>
+          <div class="sample-switch" role="tablist" aria-label="Sample messages">
+            <button type="button" class="sample-tab is-active" data-sample="0">Message 1</button>
+            <button type="button" class="sample-tab" data-sample="1">Message 2</button>
+            <button type="button" class="sample-tab" data-sample="2">Message 3</button>
+          </div>
+        </div>
+
+        <div id="messageStage" class="message-stage"></div>
+
+        <div class="choice-row">
+          <button type="button" class="choice-btn" data-flag="domain">Tricky domain</button>
+          <button type="button" class="choice-btn" data-flag="urgency">Rushed deadline</button>
+          <button type="button" class="choice-btn" data-flag="mismatch">Mismatched link or sender</button>
+          <button type="button" class="check-read-btn" id="checkReadBtn">Check your read</button>
+        </div>
+
+        <p id="readResult" class="read-result" hidden></p>
+      </section>
+
+      <section id="checks" class="checks-stream" aria-labelledby="checks-heading">
+        <div class="checks-top">
+          <h2 id="checks-heading">Three quick checks</h2>
+          <span id="scoreText">0 of 3 answered</span>
+        </div>
+
+        <div id="checksList" class="checks-list"></div>
+      </section>
+
+      <div class="mod-footer-nav">
+        <a href="./index.html#modules" class="btn-ghost">Back to modules</a>
+        <a href="./index.html#modules" class="btn-main">All modules</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="./js/module-1.js"></script>
+</body>
+</html>

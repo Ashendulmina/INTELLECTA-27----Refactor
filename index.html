@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReFactor</title>
+  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@300;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a href="#" class="brand">
+        <img src="./img/logo-no-bg-vector.svg" alt="ReFactor" class="brand-mark" />
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#modules">Modules</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="opener">
+      <div class="wrap opener-grid">
+        <div class="opener-copy">
+          <h1>One bad click or default can wreck your day.</h1>
+          <p class="lead">
+            Short, interactive guides that help you spot online traps, build safer everyday habits, and hold onto your focus. Every module pairs reading with a hands-on exercise.
+          </p>
+          <div class="cta-row">
+            <a href="#modules" class="btn-main" id="primaryCta">Open modules</a>
+            <a href="#about" class="btn-ghost">About ReFactor</a>
+          </div>
+        </div>
+
+        <div class="opener-visual">
+          <img src="./img/hero-img.svg" alt="Selection frame with red crosshair and pointer" class="hero-img" />
+        </div>
+      </div>
+
+      <div class="opener-bars" aria-hidden="true">
+        <span class="red-bar"></span>
+        <span class="red-bar"></span>
+        <span class="red-bar"></span>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div class="wrap about-layout">
+        <div data-stagger>
+          <h2>What this actually is</h2>
+        </div>
+        <div class="about-copy" data-stagger>
+          <p>
+            Most advice tells you to be careful, use strong passwords, or take a break, then leaves you with a wall of text. ReFactor puts the decision in front of you first: inspect a sketchy message, test passphrase length, audit app toggles, and measure how constant pings chop up a week.
+          </p>
+          <p>
+            Read a short section, run the exercise inside the article, and finish with three scenario questions. Everything stays in your browser with no accounts or tracking.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="modules" class="modules">
+      <div class="wrap">
+        <div class="section-top" data-stagger>
+          <h2>Modules</h2>
+          <span>6 modules</span>
+        </div>
+
+        <ul class="topic-list">
+          <li data-stagger>
+            <a href="./module-1.html" class="topic-row" data-mod="1">
+              <span class="num">1</span>
+              <span class="title">Think Before You Click</span>
+              <span class="summary">Fake domains, urgent pressure, and links that point somewhere else.</span>
+              <span class="mod-status" data-status="1">0/3</span>
+              <span class="go" aria-hidden="true">&#8594;</span>
+            </a>
+          </li>
+
+          <li data-stagger>
+            <a href="./module-2.html" class="topic-row" data-mod="2">
+              <span class="num">2</span>
+              <span class="title">Strong Passwords, Strong Defense</span>
+              <span class="summary">Why length matters more than trickery, and how common patterns fail fast.</span>
+              <span class="mod-status" data-status="2">0/3</span>
+              <span class="go" aria-hidden="true">&#8594;</span>
+            </a>
+          </li>
+
+          <li data-stagger>
+            <a href="./module-3.html" class="topic-row" data-mod="3">
+              <span class="num">3</span>
+              <span class="title">Staying Safe Online</span>
+              <span class="summary">App permissions and hidden photo data left open by default.</span>
+              <span class="mod-status" data-status="3">0/3</span>
+              <span class="go" aria-hidden="true">&#8594;</span>
+            </a>
+          </li>
+
+          <li data-stagger>
+            <a href="./module-4.html" class="topic-row" data-mod="4">
+              <span class="num">4</span>
+              <span class="title">Balance Your Screen Time</span>
+              <span class="summary">How constant switching adds up across the week and how batching helps.</span>
+              <span class="mod-status" data-status="4">0/3</span>
+              <span class="go" aria-hidden="true">&#8594;</span>
+            </a>
+          </li>
+
+          <li data-stagger>
+            <a href="./module-5.html" class="topic-row" data-mod="5">
+              <span class="num">5</span>
+              <span class="title">Be Kind Online</span>
+              <span class="summary">How group chats escalate and what speaking up early actually changes.</span>
+              <span class="mod-status" data-status="5">0/3</span>
+              <span class="go" aria-hidden="true">&#8594;</span>
+            </a>
+          </li>
+
+          <li data-stagger>
+            <a href="./module-6.html" class="topic-row" data-mod="6">
+              <span class="num">6</span>
+              <span class="title">Digital Detox</span>
+              <span class="summary">Stepping off screens at night with a routine that fits real life.</span>
+              <span class="mod-status" data-status="6">0/3</span>
+              <span class="go" aria-hidden="true">&#8594;</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="loop" class="loop" aria-label="Safety loop">
+      <div class="wrap loop-layout">
+        <div class="loop-rail" data-stagger>
+          <p class="loop-label">Key to online safety is:</p>
+          <p class="loop-copy">
+            Noticing first, deciding second and never let urgency make the decisions for you.
+          </p>
+          <div class="loop-bars" aria-hidden="true">
+            <span class="red-arrow-type-shit"></span>
+            <span class="red-arrow-type-shit"></span>
+            <span class="red-arrow-type-shit"></span>
+          </div>
+        </div>
+
+        <div class="loop-visual" data-stagger>
+          <img
+            src="./img/digi-key.svg"
+            alt="Read: Spot the hooks, domains or inconsistencies. Reflect: Think and identify the situation. Respond: Close it, report it, or lock it down."
+            class="loop-img"
+          />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="foot-main">
+      <div class="wrap foot-grid">
+        <div class="foot-info">
+          <span class="foot-brand">
+            <img src="./img/logo-no-bg-vector.svg" alt="ReFactor" class="brand-mark brand-mark--sm" />
+          </span>
+          <p class="foot-note">
+            Interactive guides on digital habits, security, and focus for everyday digital resilience.
+          </p>
+        </div>
+
+        <div class="foot-actions">
+          <a href="#about">About</a>
+          <a href="#modules">Modules</a>
+          <button type="button" class="reset-btn" id="resetProgressBtn">Reset progress</button>
+        </div>
+      </div>
+
+      <div class="foot-bars" aria-hidden="true">
+        <span class="red-bar red-bar--sm"></span>
+        <span class="red-bar red-bar--sm"></span>
+        <span class="red-bar red-bar--sm"></span>
+      </div>
+    </div>
+
+    <div class="foot-bottom">
+      <div class="wrap">
+        <p class="foot-copy">&copy; 2026 ReFactor. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/home.js" defer></script>
+</body>
+</html>

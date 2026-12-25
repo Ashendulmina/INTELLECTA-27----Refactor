@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Staying Safe Online - ReFactor</title>
+  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@300;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/module-3.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a href="./index.html" class="brand">
+        <img src="./img/logo-no-bg-vector.svg" alt="ReFactor" class="brand-mark" />
+      </a>
+      <nav class="nav" aria-label="Module navigation">
+        <a href="./index.html#modules">Modules</a>
+        <a href="#exercise">Exercise</a>
+        <a href="#checks">Checks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap mod-main">
+    <aside class="chapter-rail" aria-label="In this guide">
+      <div class="chapter-sticky">
+        <span class="chapter-title">In this guide</span>
+        <nav class="chapter-list">
+          <a href="#point-permissions" class="chapter-link is-current" data-chapter="point-permissions">App permissions</a>
+          <a href="#point-metadata" class="chapter-link" data-chapter="point-metadata">Hidden photo data</a>
+          <a href="#point-defaults" class="chapter-link" data-chapter="point-defaults">Default visibility</a>
+          <a href="#exercise" class="chapter-link" data-chapter="exercise">Audit a setup</a>
+          <a href="#checks" class="chapter-link" data-chapter="checks">Quick checks</a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="mod-content">
+      <section class="mod-head">
+        <h1>Staying Safe Online: My Digital Rules</h1> 
+        <p class="mod-lead">
+          Privacy slips rarely happen because someone posted their address on purpose. They usually happen quietly through apps asking for more access than they need, photos carrying hidden details, and accounts left on their factory defaults.
+        </p>
+      </section>
+
+      <article class="reading-flow">
+        <section id="point-permissions" class="point-section">
+          <h2>Giving apps only what their job requires</h2>
+          <p>
+            When you install a new app and tap allow on every prompt just to reach the main screen, you hand over access that often stays active for months. A basic photo editor or unit converter has no business reading your live location, scanning your full contact list, or running in the background while you sleep.
+          </p>
+
+          <figure class="mod-diagram">
+            <img
+              src="./module-diagrams/module-3-diagram-A.svg"
+              alt="Comparison of over-broad app permissions versus only the permissions a Notes app requires"
+            />
+          </figure>
+
+          <p>
+            Treat permissions like keys to rooms in a house. Give temporary access only while you are actively using a feature, pick selected photos instead of your whole camera roll whenever your phone offers that choice, and clear out apps you have not opened in a few months.
+          </p>
+        </section>
+
+        <section id="point-metadata" class="point-section">
+          <h2>What a raw photo file carries with it</h2>
+          <p>
+            Every time your phone camera saves an image, it tucks extra technical notes inside the file alongside the picture itself. That hidden record, often called EXIF data, can include the exact time the shot was taken, the phone model, and the GPS coordinates where you were standing.
+          </p>
+
+          <figure class="mod-diagram">
+            <img
+              src="./module-diagrams/module-3-diagram-B.svg"
+              alt="Diagram showing hidden EXIF metadata inside a raw photo file including date, device, software, and GPS coordinates"
+            />
+          </figure>
+
+          <p>
+            Many social platforms strip location tags when you upload, yet sending an original image file directly in a group chat, email, or public forum often preserves everything intact. Turning off location tags in your camera settings or sharing a screenshot instead of the raw file keeps your daily routines private.
+          </p>
+        </section>
+
+        <section id="point-defaults" class="point-section">
+          <h2>Checking what accounts broadcast by default</h2>
+          <p>
+            New accounts on social apps, gaming profiles, and cloud drives are frequently tuned to make discovery easy rather than to protect your space. Public friend lists, searchable phone numbers, open message requests, and shared folders set to anyone with the link all expose more than most people realize.
+          </p>
+          <p>
+            Spending five minutes inside your privacy settings once a term closes those quiet leaks. Switch profiles and posts to friends only, hide your email and phone number from public lookup, and review which third party apps are still connected to your main login.
+          </p>
+        </section>
+      </article>
+
+      <section id="exercise" class="exercise-stream" aria-labelledby="exercise-heading">
+        <div class="exercise-header">
+          <h2 id="exercise-heading">Trim down an everyday setup</h2>
+          <div class="sample-switch" role="tablist" aria-label="Setup scenarios">
+            <button type="button" class="sample-tab is-active" data-scenario="0">Photo app</button>
+            <button type="button" class="sample-tab" data-scenario="1">Sharing a photo</button>
+            <button type="button" class="sample-tab" data-scenario="2">Social profile</button>
+          </div>
+        </div>
+
+        <p id="scenarioIntro" class="scenario-intro"></p>
+
+        <div id="toggleList" class="toggle-list"></div>
+
+        <div class="audit-actions">
+          <button type="button" class="check-read-btn" id="auditBtn">Check your setup</button>
+        </div>
+
+        <p id="auditResult" class="read-result" hidden></p>
+      </section>
+
+      <section id="checks" class="checks-stream" aria-labelledby="checks-heading">
+        <div class="checks-top">
+          <h2 id="checks-heading">Three quick checks</h2>
+          <span id="scoreText">0 of 3 answered</span>
+        </div>
+
+        <div id="checksList" class="checks-list"></div>
+      </section>
+
+      <div class="mod-footer-nav">
+        <a href="./module-2.html" class="btn-ghost">Previous: Module 2</a>
+        <a href="./index.html#modules" class="btn-main">All modules</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="./js/module-3.js"></script>
+</body>
+</html>

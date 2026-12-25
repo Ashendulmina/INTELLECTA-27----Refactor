@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Be Kind Online: Stop Cyberbullying - ReFactor</title>
+  <link rel="icon" type="image/svg+xml" href="./img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bitcount+Prop+Single:wght@300;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./css/module-5.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-row">
+      <a href="./index.html" class="brand">
+        <img src="./img/logo-no-bg-vector.svg" alt="ReFactor" class="brand-mark" />
+      </a>
+      <nav class="nav" aria-label="Module navigation">
+        <a href="./index.html#modules">Modules</a>
+        <a href="#exercise">Exercise</a>
+        <a href="#checks">Checks</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap mod-main">
+    <aside class="chapter-rail" aria-label="In this guide">
+      <div class="chapter-sticky">
+        <span class="chapter-title">In this guide</span>
+        <nav class="chapter-list">
+          <a href="#point-escalation" class="chapter-link is-current" data-chapter="point-escalation">How chats spiral</a>
+          <a href="#point-bystanders" class="chapter-link" data-chapter="point-bystanders">Quiet room effect</a>
+          <a href="#point-records" class="chapter-link" data-chapter="point-records">Screenshots and receipts</a>
+          <a href="#exercise" class="chapter-link" data-chapter="exercise">Thread response check</a>
+          <a href="#checks" class="chapter-link" data-chapter="checks">Quick checks</a>
+        </nav>
+      </div>
+    </aside>
+
+    <div class="mod-content">
+      <section class="mod-head">
+        <h1>Be Kind Online, Stop Cyberbullying</h1>
+        <p class="mod-lead">
+          Online pile-ons rarely start with a master plan. They usually build out of fast jokes, missing tone, and a room full of people watching a thread speed up without anyone tapping the brakes.
+        </p>
+      </section>
+
+      <article class="reading-flow">
+        <section id="point-escalation" class="point-section">
+          <h2>How a group chat turns sharp in minutes</h2>
+          <p>
+            Text strips away facial expressions, voice pitch, and pauses, which makes a borderline joke read much harsher than the sender might have intended. Once one person drops a sarcastic remark or an edited photo, others jump in to get a laugh or match the pace of the chat.
+          </p>
+
+          <figure class="mod-diagram">
+            <img
+              src="./module-diagrams/module-5-diagram.svg"
+              alt="Example group chat thread showing hostile replies, reactions, and pile-on escalation"
+            />
+          </figure>
+
+          <p>
+            Because messages scroll fast and stay visible, a moment that would have blown over in two seconds face to face can stretch across dozens of replies and pull in people who were not even part of the original disagreement.
+          </p>
+        </section>
+
+        <section id="point-bystanders" class="point-section">
+          <h2>What a single calm voice changes in the room</h2>
+          <p>
+            When nobody pushes back in a thread, silence gets read as agreement or approval. People often hold back because they do not want to get targeted next or start a public argument in front of everyone.
+          </p>
+          <p>
+            Speaking up does not have to be loud or dramatic to shift the mood. A plain line in the chat like "leave that out" or "let's drop it" breaks the momentum, and checking in directly with the person on the receiving end lets them know they are not isolated.
+          </p>
+        </section>
+
+        <section id="point-records" class="point-section">
+          <h2>Saving context and getting real backup</h2>
+          <p>
+            Deleting a cruel message or muting a chat does not always stop screenshots from circulating or stress from building up overnight. Keeping clear records of dates, handles, and messages helps if you need a trusted adult, teacher, or platform report to step in.
+          </p>
+          <p>
+            You do not have to carry heavy harassment alone just to prove you can handle it. Blocking accounts that cross the line, stepping out of toxic threads, and bringing in a trusted person early is practical self-defense, not overreacting.
+          </p>
+        </section>
+      </article>
+
+      <section id="exercise" class="exercise-stream" aria-labelledby="exercise-heading">
+        <div class="exercise-header">
+          <h2 id="exercise-heading">Read the thread and pick a response</h2>
+          <div class="sample-switch" role="tablist" aria-label="Chat scenarios">
+            <button type="button" class="sample-tab is-active" data-thread="0">Thread 1</button>
+            <button type="button" class="sample-tab" data-thread="1">Thread 2</button>
+            <button type="button" class="sample-tab" data-thread="2">Thread 3</button>
+          </div>
+        </div>
+
+        <div id="threadBox" class="thread-box"></div>
+
+        <div id="responseList" class="response-list"></div>
+
+        <p id="threadFeedback" class="read-result" hidden></p>
+      </section>
+
+      <section id="checks" class="checks-stream" aria-labelledby="checks-heading">
+        <div class="checks-top">
+          <h2 id="checks-heading">Three quick checks</h2>
+          <span id="scoreText">0 of 3 answered</span>
+        </div>
+
+        <div id="checksList" class="checks-list"></div>
+      </section>
+
+      <div class="mod-footer-nav">
+        <a href="./module-4.html" class="btn-ghost">Previous: Module 4</a>
+        <a href="./index.html#modules" class="btn-main">All modules</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="./js/module-5.js"></script>
+</body>
+</html>
